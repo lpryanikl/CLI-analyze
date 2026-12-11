@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "expense-analyzer"
+version = "0.1.0"
+description = "Учебная CLI-утилита для анализа расходов из CSV"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0,<4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.10",
+    "pandas-stubs>=2.2",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+expense-analyzer = "expense_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["expense_analyzer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.mypy]
+python_version = "3.10"
+files = ["expense_analyzer", "tests"]
+strict = true
