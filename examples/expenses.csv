@@ -1,0 +1,6 @@
+﻿date,category,amount,description,payment_method
+2026-10-02,Еда,12.50,Lunch,Card
+2026-10-03,Транспорт,3.25,Bus ticket,Card
+2026-10-05,Еда,24.00,Groceries,Card
+2026-11-01,Коммунальные услуги,48.90,Electricity,Transfer
+2026-11-03,Транспорт,3.25,Bus ticket,Cash
